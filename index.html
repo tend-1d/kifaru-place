@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kifaru Place — Club, Bar & Grill</title>
+  <meta name="description" content="Kifaru Place - Club, Bar & Grill on Mombasa Road, Nairobi. Food, drinks and vibes 24/7." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-mark">
+      <span>K</span>
+    </div>
+    <p>Loading the vibes…</p>
+  </div>
+
+  <div class="site-shell">
+    <div class="ambient ambient-1"></div>
+    <div class="ambient ambient-2"></div>
+    <div class="grain"></div>
+
+    <header class="topbar">
+      <a href="#home" class="brand">
+        <span class="brand-badge">K</span>
+        <span>
+          <strong>KIFARU PLACE</strong>
+          <small>Club • Bar • Grill</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#events">Vibes</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="sun">☀</span>
+          <span class="moon">☾</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="scroll-hero" id="home" data-progress="0">
+        <div class="scroll-hero-sticky">
+          <div class="scroll-hero-media">
+            <video
+              id="heroVideo"
+              class="hero-video"
+              muted
+              playsinline
+              preload="auto"
+              poster="hero-poster.png"
+            >
+              <source src="hero-scroll.mp4" type="video/mp4">
+            </video>
+            <div class="hero-video-overlay"></div>
+            <img src="hero-glass-cutout.png" alt="" class="hero-glass-cutout" aria-hidden="true">
+          </div>
+
+          <div class="scroll-hero-content">
+            <div class="hero-stage hero-stage-1 active" data-stage="intro">
+              <div class="eyebrow">Mombasa Road • Nairobi • Open 24 Hours</div>
+              <h1 class="hero-headline">
+                FOOD.<br>
+                DRINKS.<br>
+                <span>VIBES.</span>
+              </h1>
+              <p>
+                Scroll into a cinematic Kifaru Place intro where every movement reveals the mood,
+                the drinks and the late-night energy of Mombasa Road.
+              </p>
+            </div>
+
+            <div class="hero-stage hero-stage-2" data-stage="transform">
+              <div class="eyebrow">Scroll-driven hero sequence</div>
+              <h2>From chaos to a perfectly set night.</h2>
+              <p>
+                The hero video scrubs with scroll, turning the opening visual into a premium,
+                agency-style storytelling moment.
+              </p>
+            </div>
+
+            <div class="hero-stage hero-stage-3" data-stage="cta">
+              <div class="eyebrow">Kifaru Place</div>
+              <h2>Ready for the next scene?</h2>
+              <p>
+                Step out of the intro and into menu highlights, nightlife vibes, gallery energy
+                and everything that makes the venue memorable.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="https://wa.me/254742325367" target="_blank" rel="noopener">Order via WhatsApp</a>
+                <a class="btn btn-secondary" href="#menu">View Menu</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-progress-ui" aria-hidden="true">
+            <span class="hero-dot active"></span>
+            <span class="hero-dot"></span>
+            <span class="hero-dot"></span>
+          </div>
+
+          <div class="hero-scroll-cue">
+            <span>Scroll to continue</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="impact-banner reveal">
+        <div class="marquee">
+          <div class="marquee-track">
+            <span>NYAMA CHOMA</span>
+            <span>•</span>
+            <span>KAMBA NIGHTS</span>
+            <span>•</span>
+            <span>REGGAE SESSIONS</span>
+            <span>•</span>
+            <span>LIVE RHUMBA</span>
+            <span>•</span>
+            <span>OPEN 24 HOURS</span>
+            <span>•</span>
+            <span>NYAMA CHOMA</span>
+            <span>•</span>
+            <span>KAMBA NIGHTS</span>
+            <span>•</span>
+            <span>REGGAE SESSIONS</span>
+            <span>•</span>
+            <span>LIVE RHUMBA</span>
+            <span>•</span>
+            <span>OPEN 24 HOURS</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-grid" id="about">
+        <div class="section-copy reveal">
+          <div class="section-tag">About the place</div>
+          <h2>Built for grill lovers, music lovers and Nairobi night owls.</h2>
+          <p>
+            Kifaru Place blends the spirit of a club, bar and grill into one energetic stop.
+            The visual system here takes cues from bold food-branding boards: oversized type,
+            clean red blocks, moody contrast and fast-scrolling energy.
+          </p>
+          <div class="feature-pills">
+            <span>Dine-in</span>
+            <span>Pickup</span>
+            <span>No-contact delivery</span>
+            <span>Live entertainment</span>
+          </div>
+        </div>
+
+        <div class="about-panels reveal delay-1">
+          <article class="info-panel accent-red tilt-card">
+            <h3>BEST IN TOWN</h3>
+            <p>Big flavour. Big mood. Big nights.</p>
+          </article>
+          <article class="info-panel image-panel panel-food">
+            <div>
+              <span>Signature</span>
+              <strong>Grill culture</strong>
+            </div>
+          </article>
+          <article class="info-panel image-panel panel-vibes">
+            <div>
+              <span>After dark</span>
+              <strong>Weekend energy</strong>
+            </div>
+          </article>
+          <article class="info-panel neutral-panel">
+            <h3>Easy to find</h3>
+            <p>Mombasa Road, opposite Next-Gen Mall, Nairobi.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu section-block" id="menu">
+        <div class="section-head reveal">
+          <div class="section-tag">Menu highlights</div>
+          <h2>Grill-forward favourites.</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card reveal tilt-card">
+            <div class="menu-card-image img-nyama"></div>
+            <div class="menu-card-body">
+              <h3>Nyama Choma</h3>
+              <p>Fire-grilled goat, smoky finish, ideal for sharing.</p>
+              <strong>KES 1,250</strong>
+            </div>
+          </article>
+          <article class="menu-card reveal delay-1 tilt-card">
+            <div class="menu-card-image img-beef"></div>
+            <div class="menu-card-body">
+              <h3>Beef Fry</h3>
+              <p>Tender beef tossed with spice, onions and bold flavour.</p>
+              <strong>KES 780</strong>
+            </div>
+          </article>
+          <article class="menu-card reveal delay-2 tilt-card">
+            <div class="menu-card-image img-nyamafry"></div>
+            <div class="menu-card-body">
+              <h3>Nyama Fry</h3>
+              <p>Rich pan-fried meat served hot for late-night cravings.</p>
+              <strong>KES 850</strong>
+            </div>
+          </article>
+          <article class="menu-card reveal tilt-card">
+            <div class="menu-card-image img-chicken"></div>
+            <div class="menu-card-body">
+              <h3>Fried Chicken Tenders</h3>
+              <p>Crispy, juicy and built for sharing with drinks.</p>
+              <strong>KES 690</strong>
+            </div>
+          </article>
+          <article class="menu-card reveal delay-1 tilt-card">
+            <div class="menu-card-image img-kienyeji"></div>
+            <div class="menu-card-body">
+              <h3>Kienyeji Chicken</h3>
+              <p>Home-style local chicken with hearty, familiar taste.</p>
+              <strong>KES 1,150</strong>
+            </div>
+          </article>
+          <article class="menu-card reveal delay-2 menu-card-cta">
+            <div class="menu-card-body">
+              <h3>Ready to order?</h3>
+              <p>Get in touch for current availability, platters and drinks.</p>
+              <a class="btn btn-primary" href="tel:+254742325367">Call Now</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="events section-grid" id="events">
+        <div class="events-copy reveal">
+          <div class="section-tag">Vibes & events</div>
+          <h2>Where the week turns into a scene.</h2>
+          <p>
+            Design the venue as a destination: bold event messaging, strong CTAs and a nightlife-first tone.
+          </p>
+        </div>
+        <div class="event-board reveal delay-1">
+          <article class="event-tile accent-red tilt-card"><span>THU</span><strong>Kamba Nights</strong></article>
+          <article class="event-tile dark tilt-card"><span>FRI</span><strong>Rhumba Vibes</strong></article>
+          <article class="event-tile image-ish tilt-card"><span>SAT</span><strong>Weekend Party Mode</strong></article>
+          <article class="event-tile dark tilt-card"><span>SUN</span><strong>Reggae Sessions</strong></article>
+        </div>
+      </section>
+
+      <section class="gallery section-block" id="gallery">
+        <div class="section-head reveal">
+          <div class="section-tag">Gallery look & feel</div>
+          <h2>Visual energy inspired by premium food branding.</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card tall reveal"><div class="gallery-photo g1"></div><figcaption>Late-night crowd energy</figcaption></figure>
+          <figure class="gallery-card wide reveal delay-1"><div class="gallery-photo g2"></div><figcaption>Statement red visual language</figcaption></figure>
+          <figure class="gallery-card reveal delay-2"><div class="gallery-photo g3"></div><figcaption>Grill-first plating</figcaption></figure>
+          <figure class="gallery-card reveal"><div class="gallery-photo g4"></div><figcaption>Bar & drinks atmosphere</figcaption></figure>
+          <figure class="gallery-card wide reveal delay-1"><div class="gallery-photo g5"></div><figcaption>Bold outdoor campaign styling</figcaption></figure>
+          <figure class="gallery-card reveal delay-2"><div class="gallery-photo g6"></div><figcaption>Merch-ready modern identity</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="reviews section-block" id="reviews">
+        <div class="section-head reveal">
+          <div class="section-tag">Public sentiment</div>
+          <h2>What people remember.</h2>
+        </div>
+        <div class="review-grid">
+          <article class="review-card reveal tilt-card">
+            <div class="stars">★★★★★</div>
+            <p>“Great grilled food and a lively atmosphere. A proper Mombasa Road stop for food and music.”</p>
+            <strong>— Public review theme</strong>
+          </article>
+          <article class="review-card reveal delay-1 tilt-card">
+            <div class="stars">★★★★★</div>
+            <p>“Kamba nights are a major draw, and the place is easy to access.”</p>
+            <strong>— Public review theme</strong>
+          </article>
+          <article class="review-card reveal delay-2 tilt-card">
+            <div class="stars">★★★★☆</div>
+            <p>“A good late-night spot for football, drinks and nyama choma energy.”</p>
+            <strong>— Public review theme</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-grid" id="contact">
+        <div class="contact-copy reveal">
+          <div class="section-tag">Visit Kifaru Place</div>
+          <h2>Find the next good night fast.</h2>
+          <ul class="contact-list">
+            <li><strong>Location:</strong> Mombasa Road, Nairobi</li>
+            <li><strong>Landmark:</strong> Opposite Next-Gen Mall</li>
+            <li><strong>Phone / WhatsApp:</strong> <a href="tel:+254742325367">0742 325367</a></li>
+            <li><strong>Hours:</strong> Open 24 hours</li>
+          </ul>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/254742325367" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-secondary" href="tel:+254742325367">Call</a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/kifaru_place_/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/kifaruplace/" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+        <div class="map-wrap reveal delay-1">
+          <iframe title="Kifaru Place map" src="https://www.google.com/maps?q=Mombasa%20Road%2C%20Nairobi&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>KIFARU PLACE</strong>
+        <p>Club, Bar & Grill — Mombasa Road, Nairobi.</p>
+      </div>
+      <a href="#home" class="footer-top">Back to top ↑</a>
+    </footer>
+  </div>
+
+  <a class="floating-whatsapp" href="https://wa.me/254742325367" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
